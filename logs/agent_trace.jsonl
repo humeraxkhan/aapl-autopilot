@@ -1,0 +1,228 @@
+{"ts": "2026-03-28T02:49:21.569106", "event": "agent.start", "ticker": "AAPL"}
+{"ts": "2026-03-28T02:49:21.571725", "event": "tool.get_metrics"}
+{"ts": "2026-03-28T02:49:21.579463", "event": "tool.get_metrics.result", "revenue": 416161000000.0}
+{"ts": "2026-03-28T02:49:21.582027", "event": "tool.macro"}
+{"ts": "2026-03-28T02:49:21.586507", "event": "tool.retrieve", "query": "Apple corporate Corporate information investors", "n": 4}
+{"ts": "2026-03-28T02:49:30.339550", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:49:30.342324", "event": "tool.score.corporate"}
+{"ts": "2026-03-28T02:49:30.344548", "event": "llm.call", "system_chars": 249, "user_chars": 477}
+{"ts": "2026-03-28T02:49:30.346829", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:49:30.360675", "event": "tool.score.corporate.result", "score": 8.5}
+{"ts": "2026-03-28T02:49:30.364645", "event": "tool.retrieve", "query": "Apple product Product information investors", "n": 4}
+{"ts": "2026-03-28T02:49:30.694147", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:49:30.696842", "event": "tool.score.product"}
+{"ts": "2026-03-28T02:49:30.699699", "event": "llm.call", "system_chars": 181, "user_chars": 475}
+{"ts": "2026-03-28T02:49:30.702139", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:49:30.704598", "event": "tool.score.product.result", "score": 9.2}
+{"ts": "2026-03-28T02:49:30.708641", "event": "tool.retrieve", "query": "Apple financial Financial information investors", "n": 4}
+{"ts": "2026-03-28T02:49:31.041426", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:49:31.044632", "event": "tool.score.financial"}
+{"ts": "2026-03-28T02:49:31.047959", "event": "llm.call", "system_chars": 163, "user_chars": 477}
+{"ts": "2026-03-28T02:49:31.050744", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:49:31.053220", "event": "tool.score.financial.result", "score": 9.5}
+{"ts": "2026-03-28T02:49:31.058109", "event": "tool.retrieve", "query": "Apple organisation Organisation information investors", "n": 4}
+{"ts": "2026-03-28T02:49:31.367667", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:49:31.370214", "event": "tool.score.organisation"}
+{"ts": "2026-03-28T02:49:31.372413", "event": "llm.call", "system_chars": 176, "user_chars": 480}
+{"ts": "2026-03-28T02:49:31.374709", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:49:31.377067", "event": "tool.score.organisation.result", "score": 9.5}
+{"ts": "2026-03-28T02:49:31.380785", "event": "tool.retrieve", "query": "Apple customer Customer information investors", "n": 4}
+{"ts": "2026-03-28T02:49:31.677532", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:49:31.680064", "event": "tool.score.customer"}
+{"ts": "2026-03-28T02:49:31.682230", "event": "llm.call", "system_chars": 171, "user_chars": 476}
+{"ts": "2026-03-28T02:49:31.684487", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:49:31.687061", "event": "tool.score.customer.result", "score": 9.5}
+{"ts": "2026-03-28T02:49:31.691027", "event": "tool.advisory", "overall": 9.275}
+{"ts": "2026-03-28T02:49:31.693259", "event": "llm.call", "system_chars": 433, "user_chars": 689}
+{"ts": "2026-03-28T02:49:31.695843", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:49:31.718116", "event": "agent.complete", "overall": 9.275, "track": "Listing Ready"}
+{"ts": "2026-03-28T02:57:18.641721", "event": "agent.start", "ticker": "AAPL"}
+{"ts": "2026-03-28T02:57:18.645082", "event": "tool.get_metrics"}
+{"ts": "2026-03-28T02:57:18.652922", "event": "tool.get_metrics.result", "revenue": 416161000000.0}
+{"ts": "2026-03-28T02:57:18.655585", "event": "tool.macro"}
+{"ts": "2026-03-28T02:57:18.660425", "event": "tool.retrieve", "query": "Apple corporate Corporate information investors", "n": 4}
+{"ts": "2026-03-28T02:57:19.563461", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:57:19.566186", "event": "tool.score.corporate"}
+{"ts": "2026-03-28T02:57:19.570071", "event": "llm.call", "system_chars": 249, "user_chars": 477}
+{"ts": "2026-03-28T02:57:19.573583", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:57:19.576017", "event": "tool.score.corporate.result", "score": 8.5}
+{"ts": "2026-03-28T02:57:19.580934", "event": "tool.retrieve", "query": "Apple product Product information investors", "n": 4}
+{"ts": "2026-03-28T02:57:20.082862", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:57:20.086753", "event": "tool.score.product"}
+{"ts": "2026-03-28T02:57:20.089687", "event": "llm.call", "system_chars": 181, "user_chars": 475}
+{"ts": "2026-03-28T02:57:20.093309", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:57:20.097051", "event": "tool.score.product.result", "score": 9.2}
+{"ts": "2026-03-28T02:57:20.103129", "event": "tool.retrieve", "query": "Apple financial Financial information investors", "n": 4}
+{"ts": "2026-03-28T02:57:20.560823", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:57:20.564097", "event": "tool.score.financial"}
+{"ts": "2026-03-28T02:57:20.566952", "event": "llm.call", "system_chars": 163, "user_chars": 477}
+{"ts": "2026-03-28T02:57:20.570714", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:57:20.573763", "event": "tool.score.financial.result", "score": 9.5}
+{"ts": "2026-03-28T02:57:20.579847", "event": "tool.retrieve", "query": "Apple organisation Organisation information investors", "n": 4}
+{"ts": "2026-03-28T02:57:20.980630", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:57:20.983728", "event": "tool.score.organisation"}
+{"ts": "2026-03-28T02:57:20.987060", "event": "llm.call", "system_chars": 176, "user_chars": 480}
+{"ts": "2026-03-28T02:57:20.990241", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:57:20.993723", "event": "tool.score.organisation.result", "score": 9.5}
+{"ts": "2026-03-28T02:57:20.998644", "event": "tool.retrieve", "query": "Apple customer Customer information investors", "n": 4}
+{"ts": "2026-03-28T02:57:21.478943", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:57:21.482635", "event": "tool.score.customer"}
+{"ts": "2026-03-28T02:57:21.485954", "event": "llm.call", "system_chars": 171, "user_chars": 476}
+{"ts": "2026-03-28T02:57:21.488878", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:57:21.491637", "event": "tool.score.customer.result", "score": 9.5}
+{"ts": "2026-03-28T02:57:21.496073", "event": "tool.advisory", "overall": 9.275}
+{"ts": "2026-03-28T02:57:21.498813", "event": "llm.call", "system_chars": 433, "user_chars": 689}
+{"ts": "2026-03-28T02:57:21.501278", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:57:21.516224", "event": "agent.complete", "overall": 9.275, "track": "Listing Ready"}
+{"ts": "2026-03-28T02:59:57.038651", "event": "agent.start", "ticker": "AAPL"}
+{"ts": "2026-03-28T02:59:57.041031", "event": "tool.get_metrics"}
+{"ts": "2026-03-28T02:59:57.048262", "event": "tool.get_metrics.result", "revenue": 416161000000.0}
+{"ts": "2026-03-28T02:59:57.050663", "event": "tool.macro"}
+{"ts": "2026-03-28T02:59:57.055125", "event": "tool.retrieve", "query": "Apple corporate Corporate information investors", "n": 4}
+{"ts": "2026-03-28T02:59:57.758275", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:59:57.761061", "event": "tool.score.corporate"}
+{"ts": "2026-03-28T02:59:57.763776", "event": "llm.call", "system_chars": 249, "user_chars": 477}
+{"ts": "2026-03-28T02:59:57.766348", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:59:57.768872", "event": "tool.score.corporate.result", "score": 8.5}
+{"ts": "2026-03-28T02:59:57.772656", "event": "tool.retrieve", "query": "Apple product Product information investors", "n": 4}
+{"ts": "2026-03-28T02:59:58.129736", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:59:58.132738", "event": "tool.score.product"}
+{"ts": "2026-03-28T02:59:58.135185", "event": "llm.call", "system_chars": 181, "user_chars": 475}
+{"ts": "2026-03-28T02:59:58.137604", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:59:58.139932", "event": "tool.score.product.result", "score": 9.2}
+{"ts": "2026-03-28T02:59:58.144165", "event": "tool.retrieve", "query": "Apple financial Financial information investors", "n": 4}
+{"ts": "2026-03-28T02:59:58.496923", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:59:58.499681", "event": "tool.score.financial"}
+{"ts": "2026-03-28T02:59:58.502510", "event": "llm.call", "system_chars": 163, "user_chars": 477}
+{"ts": "2026-03-28T02:59:58.505354", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:59:58.508745", "event": "tool.score.financial.result", "score": 9.5}
+{"ts": "2026-03-28T02:59:58.513392", "event": "tool.retrieve", "query": "Apple organisation Organisation information investors", "n": 4}
+{"ts": "2026-03-28T02:59:58.877461", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:59:58.880296", "event": "tool.score.organisation"}
+{"ts": "2026-03-28T02:59:58.882492", "event": "llm.call", "system_chars": 176, "user_chars": 480}
+{"ts": "2026-03-28T02:59:58.884644", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:59:58.886980", "event": "tool.score.organisation.result", "score": 9.5}
+{"ts": "2026-03-28T02:59:58.890943", "event": "tool.retrieve", "query": "Apple customer Customer information investors", "n": 4}
+{"ts": "2026-03-28T02:59:59.237778", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T02:59:59.240356", "event": "tool.score.customer"}
+{"ts": "2026-03-28T02:59:59.242585", "event": "llm.call", "system_chars": 171, "user_chars": 476}
+{"ts": "2026-03-28T02:59:59.244814", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:59:59.247129", "event": "tool.score.customer.result", "score": 9.5}
+{"ts": "2026-03-28T02:59:59.251145", "event": "tool.advisory", "overall": 9.275}
+{"ts": "2026-03-28T02:59:59.253535", "event": "llm.call", "system_chars": 433, "user_chars": 689}
+{"ts": "2026-03-28T02:59:59.255803", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T02:59:59.278238", "event": "agent.complete", "overall": 9.275, "track": "Listing Ready"}
+{"ts": "2026-03-28T03:02:53.729555", "event": "agent.start", "ticker": "AAPL"}
+{"ts": "2026-03-28T03:02:53.733002", "event": "tool.get_metrics"}
+{"ts": "2026-03-28T03:02:53.744778", "event": "tool.get_metrics.result", "revenue": 416161000000.0}
+{"ts": "2026-03-28T03:02:53.748190", "event": "tool.macro"}
+{"ts": "2026-03-28T03:02:53.754670", "event": "tool.retrieve", "query": "Apple corporate Corporate information investors", "n": 4}
+{"ts": "2026-03-28T03:02:54.620668", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:02:54.624122", "event": "tool.score.corporate"}
+{"ts": "2026-03-28T03:02:54.627244", "event": "llm.call", "system_chars": 249, "user_chars": 477}
+{"ts": "2026-03-28T03:02:54.630627", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:02:54.634776", "event": "tool.score.corporate.result", "score": 8.5}
+{"ts": "2026-03-28T03:02:54.639512", "event": "tool.retrieve", "query": "Apple product Product information investors", "n": 4}
+{"ts": "2026-03-28T03:02:55.138634", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:02:55.142290", "event": "tool.score.product"}
+{"ts": "2026-03-28T03:02:55.145693", "event": "llm.call", "system_chars": 181, "user_chars": 475}
+{"ts": "2026-03-28T03:02:55.148689", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:02:55.151511", "event": "tool.score.product.result", "score": 9.2}
+{"ts": "2026-03-28T03:02:55.157319", "event": "tool.retrieve", "query": "Apple financial Financial information investors", "n": 4}
+{"ts": "2026-03-28T03:02:55.648949", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:02:55.651626", "event": "tool.score.financial"}
+{"ts": "2026-03-28T03:02:55.654461", "event": "llm.call", "system_chars": 163, "user_chars": 477}
+{"ts": "2026-03-28T03:02:55.657617", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:02:55.660265", "event": "tool.score.financial.result", "score": 9.5}
+{"ts": "2026-03-28T03:02:55.664976", "event": "tool.retrieve", "query": "Apple organisation Organisation information investors", "n": 4}
+{"ts": "2026-03-28T03:02:56.028613", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:02:56.031592", "event": "tool.score.organisation"}
+{"ts": "2026-03-28T03:02:56.034258", "event": "llm.call", "system_chars": 176, "user_chars": 480}
+{"ts": "2026-03-28T03:02:56.037431", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:02:56.041179", "event": "tool.score.organisation.result", "score": 9.5}
+{"ts": "2026-03-28T03:02:56.045294", "event": "tool.retrieve", "query": "Apple customer Customer information investors", "n": 4}
+{"ts": "2026-03-28T03:02:56.415640", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:02:56.418395", "event": "tool.score.customer"}
+{"ts": "2026-03-28T03:02:56.420748", "event": "llm.call", "system_chars": 171, "user_chars": 476}
+{"ts": "2026-03-28T03:02:56.423352", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:02:56.425613", "event": "tool.score.customer.result", "score": 9.5}
+{"ts": "2026-03-28T03:02:56.429874", "event": "tool.advisory", "overall": 9.275}
+{"ts": "2026-03-28T03:02:56.432277", "event": "llm.call", "system_chars": 433, "user_chars": 689}
+{"ts": "2026-03-28T03:02:56.434534", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:02:56.447938", "event": "agent.complete", "overall": 9.275, "track": "Listing Ready"}
+{"ts": "2026-03-28T03:07:18.524529", "event": "agent.start", "ticker": "AAPL"}
+{"ts": "2026-03-28T03:07:18.528178", "event": "tool.get_metrics"}
+{"ts": "2026-03-28T03:07:18.538055", "event": "tool.get_metrics.result", "revenue": 416161000000.0}
+{"ts": "2026-03-28T03:07:18.541753", "event": "tool.macro"}
+{"ts": "2026-03-28T03:07:18.548399", "event": "tool.retrieve", "query": "Apple corporate Corporate information investors", "n": 4}
+{"ts": "2026-03-28T03:07:19.559851", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:07:19.563975", "event": "tool.score.corporate"}
+{"ts": "2026-03-28T03:07:19.567257", "event": "llm.call", "system_chars": 249, "user_chars": 477}
+{"ts": "2026-03-28T03:07:19.570935", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:07:19.574428", "event": "tool.score.corporate.result", "score": 8.5}
+{"ts": "2026-03-28T03:07:19.580347", "event": "tool.retrieve", "query": "Apple product Product information investors", "n": 4}
+{"ts": "2026-03-28T03:07:20.044363", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:07:20.048409", "event": "tool.score.product"}
+{"ts": "2026-03-28T03:07:20.052015", "event": "llm.call", "system_chars": 181, "user_chars": 475}
+{"ts": "2026-03-28T03:07:20.054932", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:07:20.058165", "event": "tool.score.product.result", "score": 9.2}
+{"ts": "2026-03-28T03:07:20.062879", "event": "tool.retrieve", "query": "Apple financial Financial information investors", "n": 4}
+{"ts": "2026-03-28T03:07:20.496145", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:07:20.499944", "event": "tool.score.financial"}
+{"ts": "2026-03-28T03:07:20.502908", "event": "llm.call", "system_chars": 163, "user_chars": 477}
+{"ts": "2026-03-28T03:07:20.506487", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:07:20.509791", "event": "tool.score.financial.result", "score": 9.5}
+{"ts": "2026-03-28T03:07:20.514101", "event": "tool.retrieve", "query": "Apple organisation Organisation information investors", "n": 4}
+{"ts": "2026-03-28T03:07:20.905938", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:07:20.910114", "event": "tool.score.organisation"}
+{"ts": "2026-03-28T03:07:20.913727", "event": "llm.call", "system_chars": 176, "user_chars": 480}
+{"ts": "2026-03-28T03:07:20.917899", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:07:20.921554", "event": "tool.score.organisation.result", "score": 9.5}
+{"ts": "2026-03-28T03:07:20.927309", "event": "tool.retrieve", "query": "Apple customer Customer information investors", "n": 4}
+{"ts": "2026-03-28T03:07:21.686440", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:07:21.690694", "event": "tool.score.customer"}
+{"ts": "2026-03-28T03:07:21.693642", "event": "llm.call", "system_chars": 171, "user_chars": 476}
+{"ts": "2026-03-28T03:07:21.696639", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:07:21.700139", "event": "tool.score.customer.result", "score": 9.5}
+{"ts": "2026-03-28T03:07:21.705610", "event": "tool.advisory", "overall": 9.275}
+{"ts": "2026-03-28T03:07:21.708823", "event": "llm.call", "system_chars": 433, "user_chars": 689}
+{"ts": "2026-03-28T03:07:21.712537", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:07:21.730958", "event": "agent.complete", "overall": 9.275, "track": "Listing Ready"}
+{"ts": "2026-03-28T03:09:20.518408", "event": "agent.start", "ticker": "AAPL"}
+{"ts": "2026-03-28T03:09:20.524921", "event": "tool.get_metrics"}
+{"ts": "2026-03-28T03:09:20.538218", "event": "tool.get_metrics.result", "revenue": 416161000000.0}
+{"ts": "2026-03-28T03:09:20.542511", "event": "tool.macro"}
+{"ts": "2026-03-28T03:09:20.549653", "event": "tool.retrieve", "query": "Apple corporate Corporate information investors", "n": 4}
+{"ts": "2026-03-28T03:09:21.553329", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:09:21.557991", "event": "tool.score.corporate"}
+{"ts": "2026-03-28T03:09:21.561866", "event": "llm.call", "system_chars": 249, "user_chars": 477}
+{"ts": "2026-03-28T03:09:21.566032", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:09:21.570579", "event": "tool.score.corporate.result", "score": 8.5}
+{"ts": "2026-03-28T03:09:21.577202", "event": "tool.retrieve", "query": "Apple product Product information investors", "n": 4}
+{"ts": "2026-03-28T03:09:22.294584", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:09:22.298442", "event": "tool.score.product"}
+{"ts": "2026-03-28T03:09:22.301827", "event": "llm.call", "system_chars": 181, "user_chars": 475}
+{"ts": "2026-03-28T03:09:22.305372", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:09:22.308797", "event": "tool.score.product.result", "score": 9.2}
+{"ts": "2026-03-28T03:09:22.315080", "event": "tool.retrieve", "query": "Apple financial Financial information investors", "n": 4}
+{"ts": "2026-03-28T03:09:22.750125", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:09:22.753737", "event": "tool.score.financial"}
+{"ts": "2026-03-28T03:09:22.756829", "event": "llm.call", "system_chars": 163, "user_chars": 477}
+{"ts": "2026-03-28T03:09:22.760641", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:09:22.763827", "event": "tool.score.financial.result", "score": 9.5}
+{"ts": "2026-03-28T03:09:22.769904", "event": "tool.retrieve", "query": "Apple organisation Organisation information investors", "n": 4}
+{"ts": "2026-03-28T03:09:23.421623", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:09:23.425203", "event": "tool.score.organisation"}
+{"ts": "2026-03-28T03:09:23.429143", "event": "llm.call", "system_chars": 176, "user_chars": 480}
+{"ts": "2026-03-28T03:09:23.432816", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:09:23.437099", "event": "tool.score.organisation.result", "score": 9.5}
+{"ts": "2026-03-28T03:09:23.442789", "event": "tool.retrieve", "query": "Apple customer Customer information investors", "n": 4}
+{"ts": "2026-03-28T03:09:23.890213", "event": "tool.retrieve.result", "chars": 33}
+{"ts": "2026-03-28T03:09:23.894047", "event": "tool.score.customer"}
+{"ts": "2026-03-28T03:09:23.897055", "event": "llm.call", "system_chars": 171, "user_chars": 476}
+{"ts": "2026-03-28T03:09:23.900332", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:09:23.904044", "event": "tool.score.customer.result", "score": 9.5}
+{"ts": "2026-03-28T03:09:23.909601", "event": "tool.advisory", "overall": 9.275}
+{"ts": "2026-03-28T03:09:23.913337", "event": "llm.call", "system_chars": 433, "user_chars": 689}
+{"ts": "2026-03-28T03:09:23.916471", "event": "llm.fallback", "reason": "no API key"}
+{"ts": "2026-03-28T03:09:23.933437", "event": "agent.complete", "overall": 9.275, "track": "Listing Ready"}

@@ -1,0 +1,42 @@
+{"ts": "2026-03-28T02:48:45.693813", "step": "db.init", "status": "ok", "detail": "completed", "duration_s": 2.46}
+{"ts": "2026-03-28T02:48:55.909301", "step": "ingest.market_data", "status": "ok", "detail": "completed", "duration_s": 4.04}
+{"ts": "2026-03-28T02:48:55.963364", "step": "ingest.macro", "status": "ok", "detail": "completed", "duration_s": 0.02}
+{"ts": "2026-03-28T02:49:20.409540", "step": "ingest.sec_edgar", "status": "ok", "detail": "completed", "duration_s": 24.41}
+{"ts": "2026-03-28T02:49:21.528906", "step": "model.financial_model", "status": "ok", "detail": "completed", "duration_s": 1.08}
+{"ts": "2026-03-28T02:49:31.736411", "step": "agent.funding_readiness", "status": "ok", "detail": "completed", "duration_s": 10.17}
+{"ts": "2026-03-28T02:49:32.329795", "step": "output.report", "status": "error", "detail": "Character \"\u2014\" at index 18 in text is outside the range of characters supported by the font used: \"helveticaB\". Please consider using a Unicode font.", "duration_s": 0.56}
+{"ts": "2026-03-28T02:56:47.290737", "step": "db.init", "status": "ok", "detail": "completed", "duration_s": 1.01}
+{"ts": "2026-03-28T02:56:51.219842", "step": "ingest.market_data", "status": "ok", "detail": "completed", "duration_s": 3.13}
+{"ts": "2026-03-28T02:56:51.247660", "step": "ingest.macro", "status": "ok", "detail": "completed", "duration_s": 0.02}
+{"ts": "2026-03-28T02:57:17.893208", "step": "ingest.sec_edgar", "status": "ok", "detail": "completed", "duration_s": 26.64}
+{"ts": "2026-03-28T02:57:18.631255", "step": "model.financial_model", "status": "ok", "detail": "completed", "duration_s": 0.73}
+{"ts": "2026-03-28T02:57:21.534230", "step": "agent.funding_readiness", "status": "ok", "detail": "completed", "duration_s": 2.89}
+{"ts": "2026-03-28T02:57:22.097974", "step": "output.report", "status": "error", "detail": "Character \"\u2014\" at index 18 in text is outside the range of characters supported by the font used: \"helveticaB\". Please consider using a Unicode font.", "duration_s": 0.52}
+{"ts": "2026-03-28T02:59:30.897567", "step": "db.init", "status": "ok", "detail": "completed", "duration_s": 0.99}
+{"ts": "2026-03-28T02:59:34.922889", "step": "ingest.market_data", "status": "ok", "detail": "completed", "duration_s": 3.19}
+{"ts": "2026-03-28T02:59:34.951623", "step": "ingest.macro", "status": "ok", "detail": "completed", "duration_s": 0.02}
+{"ts": "2026-03-28T02:59:56.485432", "step": "ingest.sec_edgar", "status": "ok", "detail": "completed", "duration_s": 21.53}
+{"ts": "2026-03-28T02:59:57.030720", "step": "model.financial_model", "status": "ok", "detail": "completed", "duration_s": 0.54}
+{"ts": "2026-03-28T02:59:59.293729", "step": "agent.funding_readiness", "status": "ok", "detail": "completed", "duration_s": 2.26}
+{"ts": "2026-03-28T02:59:59.729677", "step": "output.report", "status": "error", "detail": "Character \"\u2014\" at index 18 in text is outside the range of characters supported by the font used: \"helveticaB\". Please consider using a Unicode font.", "duration_s": 0.4}
+{"ts": "2026-03-28T03:02:23.805538", "step": "db.init", "status": "ok", "detail": "completed", "duration_s": 1.04}
+{"ts": "2026-03-28T03:02:27.724355", "step": "ingest.market_data", "status": "ok", "detail": "completed", "duration_s": 3.08}
+{"ts": "2026-03-28T03:02:27.755715", "step": "ingest.macro", "status": "ok", "detail": "completed", "duration_s": 0.02}
+{"ts": "2026-03-28T03:02:52.901386", "step": "ingest.sec_edgar", "status": "ok", "detail": "completed", "duration_s": 25.14}
+{"ts": "2026-03-28T03:02:53.718476", "step": "model.financial_model", "status": "ok", "detail": "completed", "duration_s": 0.81}
+{"ts": "2026-03-28T03:02:56.465372", "step": "agent.funding_readiness", "status": "ok", "detail": "completed", "duration_s": 2.74}
+{"ts": "2026-03-28T03:02:56.926504", "step": "output.report", "status": "error", "detail": "Character \"\u2022\" at index 0 in text is outside the range of characters supported by the font used: \"helvetica\". Please consider using a Unicode font.", "duration_s": 0.43}
+{"ts": "2026-03-28T03:06:44.346487", "step": "db.init", "status": "ok", "detail": "completed", "duration_s": 1.13}
+{"ts": "2026-03-28T03:06:48.477187", "step": "ingest.market_data", "status": "ok", "detail": "completed", "duration_s": 3.27}
+{"ts": "2026-03-28T03:06:48.506744", "step": "ingest.macro", "status": "ok", "detail": "completed", "duration_s": 0.02}
+{"ts": "2026-03-28T03:07:17.634000", "step": "ingest.sec_edgar", "status": "ok", "detail": "completed", "duration_s": 29.12}
+{"ts": "2026-03-28T03:07:18.511182", "step": "model.financial_model", "status": "ok", "detail": "completed", "duration_s": 0.87}
+{"ts": "2026-03-28T03:07:21.755628", "step": "agent.funding_readiness", "status": "ok", "detail": "completed", "duration_s": 3.23}
+{"ts": "2026-03-28T03:07:22.429763", "step": "output.report", "status": "ok", "detail": "completed", "duration_s": 0.62}
+{"ts": "2026-03-28T03:08:45.429118", "step": "db.init", "status": "ok", "detail": "completed", "duration_s": 1.16}
+{"ts": "2026-03-28T03:08:49.781325", "step": "ingest.market_data", "status": "ok", "detail": "completed", "duration_s": 3.37}
+{"ts": "2026-03-28T03:08:49.810082", "step": "ingest.macro", "status": "ok", "detail": "completed", "duration_s": 0.02}
+{"ts": "2026-03-28T03:09:19.485943", "step": "ingest.sec_edgar", "status": "ok", "detail": "completed", "duration_s": 29.67}
+{"ts": "2026-03-28T03:09:20.499443", "step": "model.financial_model", "status": "ok", "detail": "completed", "duration_s": 1.0}
+{"ts": "2026-03-28T03:09:23.957171", "step": "agent.funding_readiness", "status": "ok", "detail": "completed", "duration_s": 3.44}
+{"ts": "2026-03-28T03:09:24.811037", "step": "output.report", "status": "ok", "detail": "completed", "duration_s": 0.84}
